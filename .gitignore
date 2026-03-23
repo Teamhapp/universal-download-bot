@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+downloads/
+*.torrent
+.venv/
+*.session
+*.session-journal
+.claude/
